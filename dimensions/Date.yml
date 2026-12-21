@@ -17,12 +17,15 @@ level_attributes:
     dataset: DIM_DATE
     key_columns: [YEAR_NUM]
     name_column: YEAR_NUM
+    sort_column: YEAR_NUM
     time_unit: year
   - unique_name: Quarter
     label: Quarter
     dataset: DIM_DATE
+    description: Calendar quarter, labelled YYYY-Qn (e.g. 2026-Q2), in chronological order.
     key_columns: [YEAR_NUM, QUARTER_NUM]
-    name_column: QUARTER_NAME
+    name_column: QUARTER_LABEL
+    sort_column: QUARTER_SORT
     time_unit: quarter
   - unique_name: Month
     label: Month

@@ -28,3 +28,9 @@ columns:
     data_type: boolean
   - name: IS_MONTH_END
     data_type: boolean
+  - name: QUARTER_SORT
+    data_type: long
+    sql: "YEAR_NUM * 10 + QUARTER_NUM"
+  - name: QUARTER_LABEL
+    data_type: string
+    sql: "TO_VARCHAR(YEAR_NUM) || '-Q' || TO_VARCHAR(QUARTER_NUM)"

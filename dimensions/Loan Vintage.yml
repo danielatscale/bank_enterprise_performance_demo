@@ -1,7 +1,7 @@
 unique_name: Loan Vintage
 object_type: dimension
 label: Loan Vintage
-description: Origination vintage of consumer loans (Vintage Year > Vintage, YYYY-MM).
+description: "Origination vintage of consumer loans. Vintage is the monthly origination vintage (YYYY-MM, e.g. 2024-01) and is the level to use for 'by loan vintage'; Vintage Year rolls it up."
 is_degenerate: true
 hierarchies:
   - unique_name: Loan Vintage

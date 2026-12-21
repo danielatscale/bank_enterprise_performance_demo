@@ -1,6 +1,6 @@
 unique_name: Deposit Attrition Rate
 object_type: metric_calc
 label: Deposit Attrition Rate
-description: "Deposit accounts closed in the period divided by open deposit accounts at period end."
+description: "Deposit accounts closed in the period divided by open deposit accounts at period end. For 'where is attrition highest', prefer the count Deposit Accounts Closed."
 expression: "IIF(IsEmpty([Measures].[Deposit Account Count]) OR [Measures].[Deposit Account Count] = 0, NULL, [Measures].[Deposit Accounts Closed] / [Measures].[Deposit Account Count])"
 format: "0.00%"

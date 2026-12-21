@@ -1,7 +1,7 @@
 unique_name: Deposit Balance
 object_type: metric
 label: Deposit Balance
-description: "Total end-of-month deposit balance (USD). Semi-additive: the last snapshot in the period."
+description: "Total end-of-month deposit balance (USD). Semi-additive: in a period it returns the last month-end snapshot, never a sum over months. For balances over a range of months (e.g. the last 12 months), group by Month to show the monthly series."
 calculation_method: sum
 dataset: FACT_DEPOSIT_SNAPSHOT
 column: EOM_BALANCE

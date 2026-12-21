@@ -1,7 +1,7 @@
 unique_name: Deposit Accounts Closed
 object_type: metric
 label: Deposit Accounts Closed
-description: "Deposit accounts closed in the period (attrition)."
+description: "Deposit accounts closed in the period: the primary measure of deposit attrition. To find where attrition is highest, rank Deposit Accounts Closed by Branch Region and Deposit Customer Segment over the latest quarter."
 calculation_method: sum
 dataset: FACT_DEPOSIT_SNAPSHOT
 column: ACCOUNTS_CLOSED

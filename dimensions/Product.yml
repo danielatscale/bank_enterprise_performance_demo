@@ -1,7 +1,7 @@
 unique_name: Product
 object_type: dimension
 label: Product
-description: Bank product across all lines of business (Line of Business > Product Category > Product), e.g. Mortgage, Home Equity (HELOC), Auto (Indirect Auto Loan), deposit and treasury/payment products.
+description: "Bank product across all lines of business (Product Line of Business > Product Category > Product). Consumer Lending categories: Mortgage = 30-Year Fixed Mortgage and 15-Year Fixed Mortgage; Home Equity = Home Equity Line (HELOC) and Home Equity Loan; Auto = Indirect Auto Loan; Specialty = Marine & RV Loan. Retail Deposits: Consumer Checking (Checking), Consumer Savings (Savings), Money Market Account (Money Market), Certificate of Deposit (CD). To compare 'mortgage' use every product in the Mortgage category, listed by Product."
 type: standard
 hierarchies:
   - unique_name: Product Hierarchy
