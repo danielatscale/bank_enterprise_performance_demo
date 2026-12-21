@@ -1,0 +1,23 @@
+unique_name: Risk Rating
+object_type: dimension
+label: Risk Rating
+description: Regulatory credit risk rating of commercial facilities (Regulatory Class > Rating Grade).
+type: standard
+hierarchies:
+  - unique_name: Risk Rating Hierarchy
+    label: Risk Rating Hierarchy
+    levels:
+      - unique_name: Regulatory Class
+      - unique_name: Rating Grade
+level_attributes:
+  - unique_name: Regulatory Class
+    label: Regulatory Class
+    dataset: DIM_RISK_RATING
+    key_columns: [REGULATORY_CLASS]
+    name_column: REGULATORY_CLASS
+  - unique_name: Rating Grade
+    label: Rating Grade
+    dataset: DIM_RISK_RATING
+    key_columns: [RISK_RATING_ID]
+    name_column: RATING_GRADE
+    is_unique_key: true

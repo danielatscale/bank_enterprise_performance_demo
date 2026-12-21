@@ -1,0 +1,35 @@
+unique_name: FACT_LOAN_FACILITY_SNAPSHOT
+object_type: dataset
+label: FACT_LOAN_FACILITY_SNAPSHOT
+connection_id: Connection - BANK_ENTERPRISE_PERFORMANCE
+table: FACT_LOAN_FACILITY_SNAPSHOT
+columns:
+  - name: FACILITY_SNAPSHOT_ID
+    data_type: decimal
+  - name: SNAPSHOT_DATE
+    data_type: date
+  - name: FACILITY_ID
+    data_type: decimal
+  - name: CUSTOMER_ID
+    data_type: decimal
+  - name: PRODUCT_ID
+    data_type: decimal
+  - name: LOB_ID
+    data_type: decimal
+  - name: RISK_RATING_ID
+    data_type: decimal
+  - name: COMMITMENT_AMOUNT
+    data_type: decimal
+  - name: OUTSTANDING_BALANCE
+    data_type: decimal
+  - name: UNDRAWN_AMOUNT
+    data_type: decimal
+  - name: INTEREST_INCOME_MTD
+    data_type: decimal
+  - name: NIM_BPS
+    data_type: double
+  - name: IS_NONPERFORMING
+    data_type: boolean
+  - name: NONPERFORMING_BALANCE
+    data_type: decimal
+    sql: "CASE WHEN IS_NONPERFORMING THEN OUTSTANDING_BALANCE ELSE 0 END"

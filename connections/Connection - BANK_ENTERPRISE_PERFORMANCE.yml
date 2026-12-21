@@ -1,0 +1,6 @@
+unique_name: Connection - BANK_ENTERPRISE_PERFORMANCE
+object_type: connection
+label: Connection - BANK_ENTERPRISE_PERFORMANCE
+as_connection: SnowflakePartner
+database: SE_DEMO_LIBRARY
+schema: BANK_ENTERPRISE_PERFORMANCE

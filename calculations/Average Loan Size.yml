@@ -1,0 +1,5 @@
+unique_name: Average Loan Size
+object_type: metric_calc
+label: Average Loan Size
+description: "Origination amount divided by loan count (USD)."
+expression: "IIF(IsEmpty([Measures].[Loan Count]) OR [Measures].[Loan Count] = 0, NULL, [Measures].[Origination Amount] / [Measures].[Loan Count])"

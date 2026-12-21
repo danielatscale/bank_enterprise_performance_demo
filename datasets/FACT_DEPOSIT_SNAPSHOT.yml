@@ -1,0 +1,30 @@
+unique_name: FACT_DEPOSIT_SNAPSHOT
+object_type: dataset
+label: FACT_DEPOSIT_SNAPSHOT
+connection_id: Connection - BANK_ENTERPRISE_PERFORMANCE
+table: FACT_DEPOSIT_SNAPSHOT
+columns:
+  - name: DEPOSIT_SNAPSHOT_ID
+    data_type: decimal
+  - name: SNAPSHOT_DATE
+    data_type: date
+  - name: BRANCH_ID
+    data_type: decimal
+  - name: MARKET_ID
+    data_type: decimal
+  - name: PRODUCT_ID
+    data_type: decimal
+  - name: CUSTOMER_SEGMENT
+    data_type: string
+  - name: EOM_BALANCE
+    data_type: decimal
+  - name: AVG_DAILY_BALANCE
+    data_type: decimal
+  - name: ACCOUNT_COUNT
+    data_type: decimal
+  - name: ACCOUNTS_OPENED
+    data_type: decimal
+  - name: ACCOUNTS_CLOSED
+    data_type: decimal
+  - name: INTEREST_EXPENSE_MTD
+    data_type: decimal

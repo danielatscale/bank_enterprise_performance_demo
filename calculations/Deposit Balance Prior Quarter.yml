@@ -1,0 +1,5 @@
+unique_name: Deposit Balance Prior Quarter
+object_type: metric_calc
+label: Deposit Balance Prior Quarter
+description: "Deposit balance in the prior quarter (same period one quarter back)."
+expression: "(ParallelPeriod([Date].[Date Hierarchy].[Quarter], 1, [Date].[Date Hierarchy].CurrentMember), [Measures].[Deposit Balance])"

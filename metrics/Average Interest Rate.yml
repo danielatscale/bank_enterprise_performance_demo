@@ -1,0 +1,8 @@
+unique_name: Average Interest Rate
+object_type: metric
+label: Average Interest Rate
+description: "Average interest rate of consumer loans, in percent."
+calculation_method: average
+dataset: FACT_LOAN_ORIGINATION
+column: INTEREST_RATE_PCT
+unrelated_dimensions_handling: repeat

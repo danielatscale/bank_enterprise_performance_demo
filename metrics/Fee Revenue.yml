@@ -1,0 +1,8 @@
+unique_name: Fee Revenue
+object_type: metric
+label: Fee Revenue
+description: "Commercial payments / treasury-management fee revenue (USD)."
+calculation_method: sum
+dataset: FACT_PAYMENT_TRANSACTION
+column: FEE_REVENUE_USD
+unrelated_dimensions_handling: repeat

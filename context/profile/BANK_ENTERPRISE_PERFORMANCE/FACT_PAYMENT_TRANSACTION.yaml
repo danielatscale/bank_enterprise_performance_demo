@@ -1,0 +1,28 @@
+tables:
+- name: FACT_PAYMENT_TRANSACTION
+  schema: BANK_ENTERPRISE_PERFORMANCE
+  declared_primary_key: [PAYMENT_ID]
+  declared_foreign_keys:
+  - columns: [CUSTOMER_ID]
+    references:
+      table: DIM_CUSTOMER
+      columns: [CUSTOMER_ID]
+  - columns: [PRODUCT_ID]
+    references:
+      table: DIM_PRODUCT
+      columns: [PRODUCT_ID]
+  columns:
+  - name: PAYMENT_ID
+    type: NUMBER
+  - name: ACTIVITY_MONTH
+    type: DATE
+  - name: CUSTOMER_ID
+    type: NUMBER
+  - name: PRODUCT_ID
+    type: NUMBER
+  - name: TRANSACTION_COUNT
+    type: NUMBER
+  - name: PAYMENT_VOLUME_USD
+    type: NUMBER
+  - name: FEE_REVENUE_USD
+    type: NUMBER

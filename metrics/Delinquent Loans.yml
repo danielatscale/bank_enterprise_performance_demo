@@ -1,0 +1,8 @@
+unique_name: Delinquent Loans
+object_type: metric
+label: Delinquent Loans
+description: "Number of loans in any delinquency status (30, 60 or 90+ DPD)."
+calculation_method: sum
+dataset: FACT_LOAN_ORIGINATION
+column: IS_DELINQUENT
+unrelated_dimensions_handling: repeat

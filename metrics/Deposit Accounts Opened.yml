@@ -1,0 +1,8 @@
+unique_name: Deposit Accounts Opened
+object_type: metric
+label: Deposit Accounts Opened
+description: "Deposit accounts opened in the period."
+calculation_method: sum
+dataset: FACT_DEPOSIT_SNAPSHOT
+column: ACCOUNTS_OPENED
+unrelated_dimensions_handling: repeat

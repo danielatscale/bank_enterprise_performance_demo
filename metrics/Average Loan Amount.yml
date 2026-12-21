@@ -1,0 +1,8 @@
+unique_name: Average Loan Amount
+object_type: metric
+label: Average Loan Amount
+description: "Average originated loan size (USD)."
+calculation_method: average
+dataset: FACT_LOAN_ORIGINATION
+column: LOAN_AMOUNT
+unrelated_dimensions_handling: repeat

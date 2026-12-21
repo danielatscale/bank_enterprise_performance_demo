@@ -1,0 +1,6 @@
+unique_name: Deposit Balance QoQ Growth
+object_type: metric_calc
+label: Deposit Balance QoQ Growth
+description: "Quarter-over-quarter growth rate of deposit balance."
+expression: "IIF(IsEmpty([Measures].[Deposit Balance Prior Quarter]) OR [Measures].[Deposit Balance Prior Quarter] = 0, NULL, ([Measures].[Deposit Balance] - [Measures].[Deposit Balance Prior Quarter]) / [Measures].[Deposit Balance Prior Quarter])"
+format: "0.00%"

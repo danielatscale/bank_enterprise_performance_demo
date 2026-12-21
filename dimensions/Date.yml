@@ -1,0 +1,41 @@
+unique_name: Date
+object_type: dimension
+label: Date
+description: Calendar date shared by all facts (deposit and facility snapshot date, loan origination date, payment activity month).
+type: time
+hierarchies:
+  - unique_name: Date Hierarchy
+    label: Date Hierarchy
+    levels:
+      - unique_name: Year
+      - unique_name: Quarter
+      - unique_name: Month
+      - unique_name: Day
+level_attributes:
+  - unique_name: Year
+    label: Year
+    dataset: DIM_DATE
+    key_columns: [YEAR_NUM]
+    name_column: YEAR_NUM
+    time_unit: year
+  - unique_name: Quarter
+    label: Quarter
+    dataset: DIM_DATE
+    key_columns: [YEAR_NUM, QUARTER_NUM]
+    name_column: QUARTER_NAME
+    time_unit: quarter
+  - unique_name: Month
+    label: Month
+    description: Calendar month, labelled YYYY-MM.
+    dataset: DIM_DATE
+    key_columns: [YEAR_MONTH]
+    name_column: YEAR_MONTH
+    sort_column: YEAR_MONTH
+    time_unit: month
+  - unique_name: Day
+    label: Day
+    dataset: DIM_DATE
+    key_columns: [DATE_ID]
+    name_column: DATE_ID
+    time_unit: day
+    is_unique_key: true

@@ -1,0 +1,8 @@
+unique_name: Average NIM bps
+object_type: metric
+label: Average NIM bps
+description: "Average net interest margin of commercial facilities, in basis points."
+calculation_method: average
+dataset: FACT_LOAN_FACILITY_SNAPSHOT
+column: NIM_BPS
+unrelated_dimensions_handling: repeat

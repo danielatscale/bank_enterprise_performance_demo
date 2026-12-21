@@ -1,0 +1,65 @@
+unique_name: Customer
+object_type: dimension
+label: Customer
+description: Consumer and commercial customers of loans, payments and facilities, with segment, industry vertical, revenue band and home geography.
+type: standard
+hierarchies:
+  - unique_name: Customer Segment Hierarchy
+    label: Customer Segment Hierarchy
+    levels:
+      - unique_name: Customer Type
+      - unique_name: Customer Segment
+      - unique_name: Customer Name
+  - unique_name: Industry Vertical
+    label: Industry Vertical
+    levels:
+      - unique_name: Industry Vertical
+      - unique_name: Customer Name
+  - unique_name: Revenue Band
+    label: Revenue Band
+    levels:
+      - unique_name: Revenue Band
+      - unique_name: Customer Name
+  - unique_name: Customer Geography
+    label: Customer Geography
+    levels:
+      - unique_name: Customer Region
+      - unique_name: Customer State
+      - unique_name: Customer Name
+level_attributes:
+  - unique_name: Customer Type
+    label: Customer Type
+    dataset: DIM_CUSTOMER
+    key_columns: [CUSTOMER_TYPE]
+    name_column: CUSTOMER_TYPE
+  - unique_name: Customer Segment
+    label: Customer Segment
+    dataset: DIM_CUSTOMER
+    key_columns: [SEGMENT]
+    name_column: SEGMENT
+  - unique_name: Customer Name
+    label: Customer
+    dataset: DIM_CUSTOMER
+    key_columns: [CUSTOMER_ID]
+    name_column: CUSTOMER_NAME
+    is_unique_key: true
+  - unique_name: Industry Vertical
+    label: Industry Vertical
+    dataset: DIM_CUSTOMER
+    key_columns: [INDUSTRY_VERTICAL]
+    name_column: INDUSTRY_VERTICAL
+  - unique_name: Revenue Band
+    label: Revenue Band
+    dataset: DIM_CUSTOMER
+    key_columns: [REVENUE_BAND]
+    name_column: REVENUE_BAND
+  - unique_name: Customer Region
+    label: Customer Region
+    dataset: DIM_CUSTOMER
+    key_columns: [REGION]
+    name_column: REGION
+  - unique_name: Customer State
+    label: Customer State
+    dataset: DIM_CUSTOMER
+    key_columns: [STATE]
+    name_column: STATE

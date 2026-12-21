@@ -1,0 +1,6 @@
+unique_name: Delinquency Rate
+object_type: metric_calc
+label: Delinquency Rate
+description: "Share of loans in any delinquency status (30+ DPD)."
+expression: "IIF(IsEmpty([Measures].[Loan Count]) OR [Measures].[Loan Count] = 0, NULL, [Measures].[Delinquent Loans] / [Measures].[Loan Count])"
+format: "0.00%"

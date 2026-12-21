@@ -1,0 +1,6 @@
+unique_name: Nonperforming Ratio
+object_type: metric_calc
+label: Nonperforming Ratio
+description: "Non-performing balance as a share of outstanding balance."
+expression: "IIF(IsEmpty([Measures].[Outstanding Balance]) OR [Measures].[Outstanding Balance] = 0, NULL, [Measures].[Nonperforming Balance] / [Measures].[Outstanding Balance])"
+format: "0.00%"

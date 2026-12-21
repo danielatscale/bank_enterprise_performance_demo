@@ -1,0 +1,36 @@
+tables:
+- name: DIM_DATE
+  schema: BANK_ENTERPRISE_PERFORMANCE
+  row_count: 1096
+  declared_primary_key: [DATE_ID]
+  columns:
+  - name: DATE_ID
+    type: DATE
+    distinct_count: 1081
+  - name: DAY_OF_WEEK
+    type: NUMBER
+    distinct_count: 7
+  - name: DAY_NAME
+    type: TEXT
+  - name: DAY_OF_MONTH
+    type: NUMBER
+  - name: MONTH_NUM
+    type: NUMBER
+    distinct_count: 12
+  - name: MONTH_NAME
+    type: TEXT
+  - name: YEAR_MONTH
+    type: TEXT
+    distinct_count: 36
+  - name: QUARTER_NUM
+    type: NUMBER
+    distinct_count: 4
+  - name: QUARTER_NAME
+    type: TEXT
+  - name: YEAR_NUM
+    type: NUMBER
+    distinct_count: 4
+  - name: IS_WEEKEND
+    type: BOOLEAN
+  - name: IS_MONTH_END
+    type: BOOLEAN

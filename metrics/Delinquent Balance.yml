@@ -1,0 +1,8 @@
+unique_name: Delinquent Balance
+object_type: metric
+label: Delinquent Balance
+description: "Current balance of loans in any delinquency status (USD)."
+calculation_method: sum
+dataset: FACT_LOAN_ORIGINATION
+column: DELINQUENT_BALANCE
+unrelated_dimensions_handling: repeat

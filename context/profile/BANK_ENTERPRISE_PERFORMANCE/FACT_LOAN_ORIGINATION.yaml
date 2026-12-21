@@ -1,0 +1,60 @@
+tables:
+- name: FACT_LOAN_ORIGINATION
+  schema: BANK_ENTERPRISE_PERFORMANCE
+  row_count: 200000
+  declared_primary_key: [LOAN_ID]
+  declared_foreign_keys:
+  - columns: [BRANCH_ID]
+    references:
+      table: DIM_BRANCH
+      columns: [BRANCH_ID]
+  - columns: [CUSTOMER_ID]
+    references:
+      table: DIM_CUSTOMER
+      columns: [CUSTOMER_ID]
+  - columns: [MARKET_ID]
+    references:
+      table: DIM_MARKET
+      columns: [MARKET_ID]
+  - columns: [PRODUCT_ID]
+    references:
+      table: DIM_PRODUCT
+      columns: [PRODUCT_ID]
+  columns:
+  - name: LOAN_ID
+    type: NUMBER
+  - name: ORIGINATION_DATE
+    type: DATE
+    distinct_count: 1081
+  - name: CUSTOMER_ID
+    type: NUMBER
+  - name: BRANCH_ID
+    type: NUMBER
+  - name: MARKET_ID
+    type: NUMBER
+    distinct_count: 30
+  - name: PRODUCT_ID
+    type: NUMBER
+    distinct_count: 6
+  - name: LOAN_AMOUNT
+    type: NUMBER
+  - name: CURRENT_BALANCE
+    type: NUMBER
+  - name: INTEREST_RATE_PCT
+    type: FLOAT
+  - name: TERM_MONTHS
+    type: NUMBER
+    distinct_count: 4
+  - name: FICO_BAND
+    type: TEXT
+    distinct_count: 5
+  - name: LTV
+    type: FLOAT
+  - name: VINTAGE
+    type: TEXT
+    distinct_count: 36
+  - name: DELINQUENCY_STATUS
+    type: TEXT
+    distinct_count: 4
+  - name: DAYS_PAST_DUE
+    type: NUMBER

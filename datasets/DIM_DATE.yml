@@ -1,0 +1,30 @@
+unique_name: DIM_DATE
+object_type: dataset
+label: DIM_DATE
+connection_id: Connection - BANK_ENTERPRISE_PERFORMANCE
+table: DIM_DATE
+columns:
+  - name: DATE_ID
+    data_type: date
+  - name: DAY_OF_WEEK
+    data_type: decimal
+  - name: DAY_NAME
+    data_type: string
+  - name: DAY_OF_MONTH
+    data_type: decimal
+  - name: MONTH_NUM
+    data_type: decimal
+  - name: MONTH_NAME
+    data_type: string
+  - name: YEAR_MONTH
+    data_type: string
+  - name: QUARTER_NUM
+    data_type: decimal
+  - name: QUARTER_NAME
+    data_type: string
+  - name: YEAR_NUM
+    data_type: decimal
+  - name: IS_WEEKEND
+    data_type: boolean
+  - name: IS_MONTH_END
+    data_type: boolean

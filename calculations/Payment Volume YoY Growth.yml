@@ -1,0 +1,6 @@
+unique_name: Payment Volume YoY Growth
+object_type: metric_calc
+label: Payment Volume YoY Growth
+description: "Year-over-year growth of commercial payment volume."
+expression: "IIF(IsEmpty([Measures].[Payment Volume Prior Year]) OR [Measures].[Payment Volume Prior Year] = 0, NULL, ([Measures].[Payment Volume] - [Measures].[Payment Volume Prior Year]) / [Measures].[Payment Volume Prior Year])"
+format: "0.00%"

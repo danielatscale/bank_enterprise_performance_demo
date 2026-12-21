@@ -1,0 +1,16 @@
+unique_name: DIM_PRODUCT
+object_type: dataset
+label: DIM_PRODUCT
+connection_id: Connection - BANK_ENTERPRISE_PERFORMANCE
+table: DIM_PRODUCT
+columns:
+  - name: PRODUCT_ID
+    data_type: decimal
+  - name: PRODUCT_NAME
+    data_type: string
+  - name: PRODUCT_CATEGORY
+    data_type: string
+  - name: LINE_OF_BUSINESS
+    data_type: string
+  - name: LOB_ID
+    data_type: decimal

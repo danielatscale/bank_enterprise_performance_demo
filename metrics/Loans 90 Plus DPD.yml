@@ -1,0 +1,8 @@
+unique_name: Loans 90 Plus DPD
+object_type: metric
+label: Loans 90 Plus DPD
+description: "Number of loans 90 or more days past due."
+calculation_method: sum
+dataset: FACT_LOAN_ORIGINATION
+column: IS_90_PLUS_DPD
+unrelated_dimensions_handling: repeat

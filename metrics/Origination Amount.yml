@@ -1,0 +1,8 @@
+unique_name: Origination Amount
+object_type: metric
+label: Origination Amount
+description: "Originated consumer loan principal (USD); loan origination volume."
+calculation_method: sum
+dataset: FACT_LOAN_ORIGINATION
+column: LOAN_AMOUNT
+unrelated_dimensions_handling: repeat

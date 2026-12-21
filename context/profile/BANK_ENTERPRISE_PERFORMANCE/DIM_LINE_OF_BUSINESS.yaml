@@ -1,0 +1,13 @@
+tables:
+- name: DIM_LINE_OF_BUSINESS
+  schema: BANK_ENTERPRISE_PERFORMANCE
+  declared_primary_key: [LOB_ID]
+  columns:
+  - name: LOB_ID
+    type: NUMBER
+    distinct_count: 5
+  - name: LOB_NAME
+    type: TEXT
+  - name: SEGMENT
+    type: TEXT
+    distinct_count: 2

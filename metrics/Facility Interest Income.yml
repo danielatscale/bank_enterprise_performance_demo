@@ -1,0 +1,8 @@
+unique_name: Facility Interest Income
+object_type: metric
+label: Facility Interest Income
+description: "Interest income on commercial facilities in the period (USD)."
+calculation_method: sum
+dataset: FACT_LOAN_FACILITY_SNAPSHOT
+column: INTEREST_INCOME_MTD
+unrelated_dimensions_handling: repeat

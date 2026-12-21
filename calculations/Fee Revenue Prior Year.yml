@@ -1,0 +1,5 @@
+unique_name: Fee Revenue Prior Year
+object_type: metric_calc
+label: Fee Revenue Prior Year
+description: "Fee revenue in the same period of the prior year."
+expression: "(ParallelPeriod([Date].[Date Hierarchy].[Year], 1, [Date].[Date Hierarchy].CurrentMember), [Measures].[Fee Revenue])"

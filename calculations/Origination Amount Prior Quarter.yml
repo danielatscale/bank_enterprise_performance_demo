@@ -1,0 +1,5 @@
+unique_name: Origination Amount Prior Quarter
+object_type: metric_calc
+label: Origination Amount Prior Quarter
+description: "Originated loan principal in the prior quarter."
+expression: "(ParallelPeriod([Date].[Date Hierarchy].[Quarter], 1, [Date].[Date Hierarchy].CurrentMember), [Measures].[Origination Amount])"

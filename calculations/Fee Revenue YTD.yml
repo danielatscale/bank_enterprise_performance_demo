@@ -1,0 +1,5 @@
+unique_name: Fee Revenue YTD
+object_type: metric_calc
+label: Fee Revenue YTD
+description: "Year-to-date commercial payments fee revenue."
+expression: "Aggregate(PeriodsToDate([Date].[Date Hierarchy].[Year], [Date].[Date Hierarchy].CurrentMember), [Measures].[Fee Revenue])"

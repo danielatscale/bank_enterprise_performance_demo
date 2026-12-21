@@ -1,0 +1,48 @@
+tables:
+- name: FACT_DEPOSIT_SNAPSHOT
+  schema: BANK_ENTERPRISE_PERFORMANCE
+  row_count: 409788
+  declared_primary_key: [DEPOSIT_SNAPSHOT_ID]
+  declared_foreign_keys:
+  - columns: [BRANCH_ID]
+    references:
+      table: DIM_BRANCH
+      columns: [BRANCH_ID]
+  - columns: [MARKET_ID]
+    references:
+      table: DIM_MARKET
+      columns: [MARKET_ID]
+  - columns: [PRODUCT_ID]
+    references:
+      table: DIM_PRODUCT
+      columns: [PRODUCT_ID]
+  columns:
+  - name: DEPOSIT_SNAPSHOT_ID
+    type: NUMBER
+  - name: SNAPSHOT_DATE
+    type: DATE
+    distinct_count: 36
+  - name: BRANCH_ID
+    type: NUMBER
+    distinct_count: 993
+  - name: MARKET_ID
+    type: NUMBER
+    distinct_count: 30
+  - name: PRODUCT_ID
+    type: NUMBER
+    distinct_count: 4
+  - name: CUSTOMER_SEGMENT
+    type: TEXT
+    distinct_count: 4
+  - name: EOM_BALANCE
+    type: NUMBER
+  - name: AVG_DAILY_BALANCE
+    type: NUMBER
+  - name: ACCOUNT_COUNT
+    type: NUMBER
+  - name: ACCOUNTS_OPENED
+    type: NUMBER
+  - name: ACCOUNTS_CLOSED
+    type: NUMBER
+  - name: INTEREST_EXPENSE_MTD
+    type: NUMBER

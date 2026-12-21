@@ -1,0 +1,32 @@
+tables:
+- name: DIM_CUSTOMER
+  schema: BANK_ENTERPRISE_PERFORMANCE
+  row_count: 58000
+  declared_primary_key: [CUSTOMER_ID]
+  columns:
+  - name: CUSTOMER_ID
+    type: NUMBER
+    distinct_count: 59238
+  - name: CUSTOMER_KEY
+    type: TEXT
+  - name: CUSTOMER_NAME
+    type: TEXT
+  - name: CUSTOMER_TYPE
+    type: TEXT
+    distinct_count: 2
+  - name: SEGMENT
+    type: TEXT
+    distinct_count: 7
+  - name: INDUSTRY_VERTICAL
+    type: TEXT
+    distinct_count: 8
+  - name: REVENUE_BAND
+    type: TEXT
+  - name: REGION
+    type: TEXT
+    distinct_count: 4
+  - name: STATE
+    type: TEXT
+    distinct_count: 15
+  - name: ACQUISITION_DATE
+    type: DATE

@@ -1,0 +1,12 @@
+unique_name: Undrawn Amount
+object_type: metric
+label: Undrawn Amount
+description: "Undrawn facility commitments (USD). Semi-additive: the last snapshot in the period."
+calculation_method: sum
+dataset: FACT_LOAN_FACILITY_SNAPSHOT
+column: UNDRAWN_AMOUNT
+unrelated_dimensions_handling: repeat
+semi_additive:
+  position: last
+  relationships:
+    - facility_date

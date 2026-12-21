@@ -1,0 +1,27 @@
+tables:
+- name: DIM_BRANCH
+  schema: BANK_ENTERPRISE_PERFORMANCE
+  row_count: 1000
+  declared_primary_key: [BRANCH_ID]
+  declared_foreign_keys:
+  - columns: [MARKET_ID]
+    references:
+      table: DIM_MARKET
+      columns: [MARKET_ID]
+  columns:
+  - name: BRANCH_ID
+    type: NUMBER
+    distinct_count: 993
+  - name: BRANCH_NAME
+    type: TEXT
+  - name: BRANCH_TYPE
+    type: TEXT
+    distinct_count: 3
+  - name: MARKET_ID
+    type: NUMBER
+  - name: STATE
+    type: TEXT
+    distinct_count: 15
+  - name: REGION
+    type: TEXT
+    distinct_count: 4

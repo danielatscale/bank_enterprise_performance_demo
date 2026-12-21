@@ -1,0 +1,20 @@
+unique_name: FACT_PAYMENT_TRANSACTION
+object_type: dataset
+label: FACT_PAYMENT_TRANSACTION
+connection_id: Connection - BANK_ENTERPRISE_PERFORMANCE
+table: FACT_PAYMENT_TRANSACTION
+columns:
+  - name: PAYMENT_ID
+    data_type: decimal
+  - name: ACTIVITY_MONTH
+    data_type: date
+  - name: CUSTOMER_ID
+    data_type: decimal
+  - name: PRODUCT_ID
+    data_type: decimal
+  - name: TRANSACTION_COUNT
+    data_type: decimal
+  - name: PAYMENT_VOLUME_USD
+    data_type: decimal
+  - name: FEE_REVENUE_USD
+    data_type: decimal

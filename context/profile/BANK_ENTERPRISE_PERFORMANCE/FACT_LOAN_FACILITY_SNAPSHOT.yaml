@@ -1,0 +1,48 @@
+tables:
+- name: FACT_LOAN_FACILITY_SNAPSHOT
+  schema: BANK_ENTERPRISE_PERFORMANCE
+  declared_primary_key: [FACILITY_SNAPSHOT_ID]
+  declared_foreign_keys:
+  - columns: [CUSTOMER_ID]
+    references:
+      table: DIM_CUSTOMER
+      columns: [CUSTOMER_ID]
+  - columns: [LOB_ID]
+    references:
+      table: DIM_LINE_OF_BUSINESS
+      columns: [LOB_ID]
+  - columns: [PRODUCT_ID]
+    references:
+      table: DIM_PRODUCT
+      columns: [PRODUCT_ID]
+  - columns: [RISK_RATING_ID]
+    references:
+      table: DIM_RISK_RATING
+      columns: [RISK_RATING_ID]
+  columns:
+  - name: FACILITY_SNAPSHOT_ID
+    type: NUMBER
+  - name: SNAPSHOT_DATE
+    type: DATE
+  - name: FACILITY_ID
+    type: NUMBER
+  - name: CUSTOMER_ID
+    type: NUMBER
+  - name: PRODUCT_ID
+    type: NUMBER
+  - name: LOB_ID
+    type: NUMBER
+  - name: RISK_RATING_ID
+    type: NUMBER
+  - name: COMMITMENT_AMOUNT
+    type: NUMBER
+  - name: OUTSTANDING_BALANCE
+    type: NUMBER
+  - name: UNDRAWN_AMOUNT
+    type: NUMBER
+  - name: INTEREST_INCOME_MTD
+    type: NUMBER
+  - name: NIM_BPS
+    type: FLOAT
+  - name: IS_NONPERFORMING
+    type: BOOLEAN

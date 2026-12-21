@@ -1,0 +1,39 @@
+unique_name: Branch
+object_type: dimension
+label: Branch
+description: Bank branch of deposits and consumer loans, with branch type.
+type: standard
+hierarchies:
+  - unique_name: Branch Geography
+    label: Branch Geography
+    levels:
+      - unique_name: Branch Region
+      - unique_name: Branch State
+      - unique_name: Branch Name
+  - unique_name: Branch Type
+    label: Branch Type
+    levels:
+      - unique_name: Branch Type
+      - unique_name: Branch Name
+level_attributes:
+  - unique_name: Branch Region
+    label: Branch Region
+    dataset: DIM_BRANCH
+    key_columns: [REGION]
+    name_column: REGION
+  - unique_name: Branch State
+    label: Branch State
+    dataset: DIM_BRANCH
+    key_columns: [STATE]
+    name_column: STATE
+  - unique_name: Branch Name
+    label: Branch
+    dataset: DIM_BRANCH
+    key_columns: [BRANCH_ID]
+    name_column: BRANCH_NAME
+    is_unique_key: true
+  - unique_name: Branch Type
+    label: Branch Type
+    dataset: DIM_BRANCH
+    key_columns: [BRANCH_TYPE]
+    name_column: BRANCH_TYPE

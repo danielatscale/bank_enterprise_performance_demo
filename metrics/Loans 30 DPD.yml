@@ -1,0 +1,8 @@
+unique_name: Loans 30 DPD
+object_type: metric
+label: Loans 30 DPD
+description: "Number of loans 30 days past due."
+calculation_method: sum
+dataset: FACT_LOAN_ORIGINATION
+column: IS_30_DPD
+unrelated_dimensions_handling: repeat

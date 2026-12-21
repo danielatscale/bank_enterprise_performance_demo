@@ -1,0 +1,5 @@
+unique_name: Deposit Balance Prior Year
+object_type: metric_calc
+label: Deposit Balance Prior Year
+description: "Deposit balance in the same period of the prior year."
+expression: "(ParallelPeriod([Date].[Date Hierarchy].[Year], 1, [Date].[Date Hierarchy].CurrentMember), [Measures].[Deposit Balance])"

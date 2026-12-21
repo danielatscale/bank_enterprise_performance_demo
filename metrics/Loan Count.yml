@@ -1,0 +1,8 @@
+unique_name: Loan Count
+object_type: metric
+label: Loan Count
+description: "Number of consumer loans originated."
+calculation_method: count distinct
+dataset: FACT_LOAN_ORIGINATION
+column: LOAN_ID
+unrelated_dimensions_handling: repeat

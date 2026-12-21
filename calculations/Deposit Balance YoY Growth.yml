@@ -1,0 +1,6 @@
+unique_name: Deposit Balance YoY Growth
+object_type: metric_calc
+label: Deposit Balance YoY Growth
+description: "Year-over-year growth rate of deposit balance."
+expression: "IIF(IsEmpty([Measures].[Deposit Balance Prior Year]) OR [Measures].[Deposit Balance Prior Year] = 0, NULL, ([Measures].[Deposit Balance] - [Measures].[Deposit Balance Prior Year]) / [Measures].[Deposit Balance Prior Year])"
+format: "0.00%"

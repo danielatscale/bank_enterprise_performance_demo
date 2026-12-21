@@ -1,0 +1,23 @@
+unique_name: Line of Business
+object_type: dimension
+label: Line of Business
+description: Line of business of commercial loan facilities (Bank Segment > Line of Business).
+type: standard
+hierarchies:
+  - unique_name: Line of Business Hierarchy
+    label: Line of Business Hierarchy
+    levels:
+      - unique_name: Bank Segment
+      - unique_name: Line of Business Name
+level_attributes:
+  - unique_name: Bank Segment
+    label: Bank Segment
+    dataset: DIM_LINE_OF_BUSINESS
+    key_columns: [SEGMENT]
+    name_column: SEGMENT
+  - unique_name: Line of Business Name
+    label: Line of Business
+    dataset: DIM_LINE_OF_BUSINESS
+    key_columns: [LOB_ID]
+    name_column: LOB_NAME
+    is_unique_key: true

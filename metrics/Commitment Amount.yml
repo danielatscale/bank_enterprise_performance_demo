@@ -1,0 +1,12 @@
+unique_name: Commitment Amount
+object_type: metric
+label: Commitment Amount
+description: "CRE and middle-market facility commitments (USD). Semi-additive: the last snapshot in the period."
+calculation_method: sum
+dataset: FACT_LOAN_FACILITY_SNAPSHOT
+column: COMMITMENT_AMOUNT
+unrelated_dimensions_handling: repeat
+semi_additive:
+  position: last
+  relationships:
+    - facility_date

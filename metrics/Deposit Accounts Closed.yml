@@ -1,0 +1,8 @@
+unique_name: Deposit Accounts Closed
+object_type: metric
+label: Deposit Accounts Closed
+description: "Deposit accounts closed in the period (attrition)."
+calculation_method: sum
+dataset: FACT_DEPOSIT_SNAPSHOT
+column: ACCOUNTS_CLOSED
+unrelated_dimensions_handling: repeat

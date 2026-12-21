@@ -1,0 +1,22 @@
+unique_name: Loan Vintage
+object_type: dimension
+label: Loan Vintage
+description: Origination vintage of consumer loans (Vintage Year > Vintage, YYYY-MM).
+is_degenerate: true
+hierarchies:
+  - unique_name: Loan Vintage
+    label: Loan Vintage
+    levels:
+      - unique_name: Vintage Year
+      - unique_name: Vintage
+level_attributes:
+  - unique_name: Vintage Year
+    label: Vintage Year
+    dataset: FACT_LOAN_ORIGINATION
+    key_columns: [VINTAGE_YEAR]
+    name_column: VINTAGE_YEAR
+  - unique_name: Vintage
+    label: Vintage
+    dataset: FACT_LOAN_ORIGINATION
+    key_columns: [VINTAGE]
+    name_column: VINTAGE

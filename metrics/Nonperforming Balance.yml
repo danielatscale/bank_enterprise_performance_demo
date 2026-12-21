@@ -1,0 +1,12 @@
+unique_name: Nonperforming Balance
+object_type: metric
+label: Nonperforming Balance
+description: "Outstanding balance of non-performing facilities (USD). Semi-additive: the last snapshot in the period."
+calculation_method: sum
+dataset: FACT_LOAN_FACILITY_SNAPSHOT
+column: NONPERFORMING_BALANCE
+unrelated_dimensions_handling: repeat
+semi_additive:
+  position: last
+  relationships:
+    - facility_date

@@ -1,0 +1,34 @@
+unique_name: Loan Attributes
+object_type: dimension
+label: Loan Attributes
+description: As-of delinquency status, FICO band and term of consumer loans.
+is_degenerate: true
+hierarchies:
+  - unique_name: Delinquency Status
+    label: Delinquency Status
+    levels:
+      - unique_name: Delinquency Status
+  - unique_name: FICO Band
+    label: FICO Band
+    levels:
+      - unique_name: FICO Band
+  - unique_name: Term Months
+    label: Term Months
+    levels:
+      - unique_name: Term Months
+level_attributes:
+  - unique_name: Delinquency Status
+    label: Delinquency Status
+    dataset: FACT_LOAN_ORIGINATION
+    key_columns: [DELINQUENCY_STATUS]
+    name_column: DELINQUENCY_STATUS
+  - unique_name: FICO Band
+    label: FICO Band
+    dataset: FACT_LOAN_ORIGINATION
+    key_columns: [FICO_BAND]
+    name_column: FICO_BAND
+  - unique_name: Term Months
+    label: Term Months
+    dataset: FACT_LOAN_ORIGINATION
+    key_columns: [TERM_MONTHS]
+    name_column: TERM_MONTHS

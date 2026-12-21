@@ -1,0 +1,29 @@
+unique_name: Market
+object_type: dimension
+label: Market
+description: Metro market geography (Region > State > Market) of deposits and consumer loans.
+type: standard
+hierarchies:
+  - unique_name: Market Geography
+    label: Market Geography
+    levels:
+      - unique_name: Region
+      - unique_name: State
+      - unique_name: Market Name
+level_attributes:
+  - unique_name: Region
+    label: Region
+    dataset: DIM_MARKET
+    key_columns: [REGION]
+    name_column: REGION
+  - unique_name: State
+    label: State
+    dataset: DIM_MARKET
+    key_columns: [STATE]
+    name_column: STATE
+  - unique_name: Market Name
+    label: Market
+    dataset: DIM_MARKET
+    key_columns: [MARKET_ID]
+    name_column: MARKET_NAME
+    is_unique_key: true

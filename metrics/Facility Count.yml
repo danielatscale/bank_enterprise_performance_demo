@@ -1,0 +1,8 @@
+unique_name: Facility Count
+object_type: metric
+label: Facility Count
+description: "Number of distinct commercial facilities."
+calculation_method: count distinct
+dataset: FACT_LOAN_FACILITY_SNAPSHOT
+column: FACILITY_ID
+unrelated_dimensions_handling: repeat

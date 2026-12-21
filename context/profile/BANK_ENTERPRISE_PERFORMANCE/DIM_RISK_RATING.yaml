@@ -1,0 +1,17 @@
+tables:
+- name: DIM_RISK_RATING
+  schema: BANK_ENTERPRISE_PERFORMANCE
+  row_count: 5
+  declared_primary_key: [RISK_RATING_ID]
+  columns:
+  - name: RISK_RATING_ID
+    type: NUMBER
+    distinct_count: 5
+  - name: RATING_GRADE
+    type: TEXT
+  - name: REGULATORY_CLASS
+    type: TEXT
+    distinct_count: 3
+  - name: IS_NONPERFORMING
+    type: BOOLEAN
+    distinct_count: 2

@@ -1,0 +1,23 @@
+tables:
+- name: DIM_PRODUCT
+  schema: BANK_ENTERPRISE_PERFORMANCE
+  row_count: 24
+  declared_primary_key: [PRODUCT_ID]
+  declared_foreign_keys:
+  - columns: [LOB_ID]
+    references:
+      table: DIM_LINE_OF_BUSINESS
+      columns: [LOB_ID]
+  columns:
+  - name: PRODUCT_ID
+    type: NUMBER
+    distinct_count: 24
+  - name: PRODUCT_NAME
+    type: TEXT
+  - name: PRODUCT_CATEGORY
+    type: TEXT
+    distinct_count: 18
+  - name: LINE_OF_BUSINESS
+    type: TEXT
+  - name: LOB_ID
+    type: NUMBER

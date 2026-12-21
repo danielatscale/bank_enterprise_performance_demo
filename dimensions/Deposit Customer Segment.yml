@@ -1,0 +1,16 @@
+unique_name: Deposit Customer Segment
+object_type: dimension
+label: Deposit Customer Segment
+description: Customer segment of a deposit snapshot row (Mass Market, Mass Affluent, Private / HNW, Small Business). Use for deposit mix by customer segment.
+is_degenerate: true
+hierarchies:
+  - unique_name: Deposit Customer Segment
+    label: Deposit Customer Segment
+    levels:
+      - unique_name: Deposit Customer Segment
+level_attributes:
+  - unique_name: Deposit Customer Segment
+    label: Deposit Customer Segment
+    dataset: FACT_DEPOSIT_SNAPSHOT
+    key_columns: [CUSTOMER_SEGMENT]
+    name_column: CUSTOMER_SEGMENT

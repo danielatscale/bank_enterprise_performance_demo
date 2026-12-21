@@ -1,0 +1,8 @@
+unique_name: Payment Volume
+object_type: metric
+label: Payment Volume
+description: "Commercial payment volume (USD)."
+calculation_method: sum
+dataset: FACT_PAYMENT_TRANSACTION
+column: PAYMENT_VOLUME_USD
+unrelated_dimensions_handling: repeat

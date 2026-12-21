@@ -1,0 +1,6 @@
+unique_name: Delinquency Rate 30 DPD
+object_type: metric_calc
+label: Delinquency Rate 30 DPD
+description: "Share of loans 30 days past due."
+expression: "IIF(IsEmpty([Measures].[Loan Count]) OR [Measures].[Loan Count] = 0, NULL, [Measures].[Loans 30 DPD] / [Measures].[Loan Count])"
+format: "0.00%"

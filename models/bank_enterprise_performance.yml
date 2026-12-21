@@ -1,0 +1,194 @@
+unique_name: bank_enterprise_performance
+object_type: model
+label: Bank Enterprise Performance
+description: Unified bank enterprise-performance model across Retail Deposits, Consumer Lending, Commercial Payments and CRE + Middle Market Lending, on conformed date, geography, branch, product, customer, line-of-business and risk-rating dimensions.
+relationships:
+  - unique_name: deposit_date
+    from:
+      dataset: FACT_DEPOSIT_SNAPSHOT
+      join_columns:
+        - SNAPSHOT_DATE
+    to:
+      dimension: Date
+      level: Day
+  - unique_name: deposit_branch
+    from:
+      dataset: FACT_DEPOSIT_SNAPSHOT
+      join_columns:
+        - BRANCH_ID
+    to:
+      dimension: Branch
+      level: Branch Name
+  - unique_name: deposit_market
+    from:
+      dataset: FACT_DEPOSIT_SNAPSHOT
+      join_columns:
+        - MARKET_ID
+    to:
+      dimension: Market
+      level: Market Name
+  - unique_name: deposit_product
+    from:
+      dataset: FACT_DEPOSIT_SNAPSHOT
+      join_columns:
+        - PRODUCT_ID
+    to:
+      dimension: Product
+      level: Product Name
+  - unique_name: loan_date
+    from:
+      dataset: FACT_LOAN_ORIGINATION
+      join_columns:
+        - ORIGINATION_DATE
+    to:
+      dimension: Date
+      level: Day
+  - unique_name: loan_customer
+    from:
+      dataset: FACT_LOAN_ORIGINATION
+      join_columns:
+        - CUSTOMER_ID
+    to:
+      dimension: Customer
+      level: Customer Name
+  - unique_name: loan_branch
+    from:
+      dataset: FACT_LOAN_ORIGINATION
+      join_columns:
+        - BRANCH_ID
+    to:
+      dimension: Branch
+      level: Branch Name
+  - unique_name: loan_market
+    from:
+      dataset: FACT_LOAN_ORIGINATION
+      join_columns:
+        - MARKET_ID
+    to:
+      dimension: Market
+      level: Market Name
+  - unique_name: loan_product
+    from:
+      dataset: FACT_LOAN_ORIGINATION
+      join_columns:
+        - PRODUCT_ID
+    to:
+      dimension: Product
+      level: Product Name
+  - unique_name: payment_date
+    from:
+      dataset: FACT_PAYMENT_TRANSACTION
+      join_columns:
+        - ACTIVITY_MONTH
+    to:
+      dimension: Date
+      level: Day
+  - unique_name: payment_customer
+    from:
+      dataset: FACT_PAYMENT_TRANSACTION
+      join_columns:
+        - CUSTOMER_ID
+    to:
+      dimension: Customer
+      level: Customer Name
+  - unique_name: payment_product
+    from:
+      dataset: FACT_PAYMENT_TRANSACTION
+      join_columns:
+        - PRODUCT_ID
+    to:
+      dimension: Product
+      level: Product Name
+  - unique_name: facility_date
+    from:
+      dataset: FACT_LOAN_FACILITY_SNAPSHOT
+      join_columns:
+        - SNAPSHOT_DATE
+    to:
+      dimension: Date
+      level: Day
+  - unique_name: facility_customer
+    from:
+      dataset: FACT_LOAN_FACILITY_SNAPSHOT
+      join_columns:
+        - CUSTOMER_ID
+    to:
+      dimension: Customer
+      level: Customer Name
+  - unique_name: facility_product
+    from:
+      dataset: FACT_LOAN_FACILITY_SNAPSHOT
+      join_columns:
+        - PRODUCT_ID
+    to:
+      dimension: Product
+      level: Product Name
+  - unique_name: facility_lob
+    from:
+      dataset: FACT_LOAN_FACILITY_SNAPSHOT
+      join_columns:
+        - LOB_ID
+    to:
+      dimension: Line of Business
+      level: Line of Business Name
+  - unique_name: facility_risk_rating
+    from:
+      dataset: FACT_LOAN_FACILITY_SNAPSHOT
+      join_columns:
+        - RISK_RATING_ID
+    to:
+      dimension: Risk Rating
+      level: Rating Grade
+dimensions:
+  - Deposit Customer Segment
+  - Loan Vintage
+  - Loan Attributes
+metrics:
+  - unique_name: Average Daily Deposit Balance
+  - unique_name: Average Interest Rate
+  - unique_name: Average Loan Amount
+  - unique_name: Average LTV
+  - unique_name: Average NIM bps
+  - unique_name: Commitment Amount
+  - unique_name: Delinquent Balance
+  - unique_name: Delinquent Loans
+  - unique_name: Deposit Account Count
+  - unique_name: Deposit Accounts Closed
+  - unique_name: Deposit Accounts Opened
+  - unique_name: Deposit Balance
+  - unique_name: Deposit Interest Expense
+  - unique_name: Facility Count
+  - unique_name: Facility Interest Income
+  - unique_name: Fee Revenue
+  - unique_name: Loan Count
+  - unique_name: Loan Current Balance
+  - unique_name: Loans 30 DPD
+  - unique_name: Loans 60 DPD
+  - unique_name: Loans 90 Plus DPD
+  - unique_name: Nonperforming Balance
+  - unique_name: Origination Amount
+  - unique_name: Outstanding Balance
+  - unique_name: Payment Transaction Count
+  - unique_name: Payment Volume
+  - unique_name: Undrawn Amount
+  - unique_name: Average Loan Size
+  - unique_name: Delinquency Rate 30 DPD
+  - unique_name: Delinquency Rate 60 DPD
+  - unique_name: Delinquency Rate 90 Plus DPD
+  - unique_name: Delinquency Rate
+  - unique_name: Deposit Attrition Rate
+  - unique_name: Deposit Balance Prior Quarter
+  - unique_name: Deposit Balance Prior Year
+  - unique_name: Deposit Balance QoQ Growth
+  - unique_name: Deposit Balance YoY Growth
+  - unique_name: Facility Utilization
+  - unique_name: Fee Revenue Prior Year
+  - unique_name: Fee Revenue YoY Growth
+  - unique_name: Fee Revenue YTD
+  - unique_name: Loan Count Prior Quarter
+  - unique_name: Net Deposit Account Change
+  - unique_name: Nonperforming Ratio
+  - unique_name: Origination Amount Prior Quarter
+  - unique_name: Origination Amount QoQ Growth
+  - unique_name: Payment Volume Prior Year
+  - unique_name: Payment Volume YoY Growth

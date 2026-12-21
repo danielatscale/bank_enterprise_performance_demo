@@ -1,0 +1,5 @@
+unique_name: Net Deposit Account Change
+object_type: metric_calc
+label: Net Deposit Account Change
+description: "Deposit accounts opened minus accounts closed."
+expression: "[Measures].[Deposit Accounts Opened] - [Measures].[Deposit Accounts Closed]"

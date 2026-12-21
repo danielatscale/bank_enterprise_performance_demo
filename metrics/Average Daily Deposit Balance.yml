@@ -1,0 +1,12 @@
+unique_name: Average Daily Deposit Balance
+object_type: metric
+label: Average Daily Deposit Balance
+description: "Average daily deposit balance in the month (USD). Semi-additive: the last snapshot in the period."
+calculation_method: sum
+dataset: FACT_DEPOSIT_SNAPSHOT
+column: AVG_DAILY_BALANCE
+unrelated_dimensions_handling: repeat
+semi_additive:
+  position: last
+  relationships:
+    - deposit_date

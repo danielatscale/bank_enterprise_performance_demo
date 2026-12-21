@@ -1,0 +1,14 @@
+unique_name: DIM_MARKET
+object_type: dataset
+label: DIM_MARKET
+connection_id: Connection - BANK_ENTERPRISE_PERFORMANCE
+table: DIM_MARKET
+columns:
+  - name: MARKET_ID
+    data_type: decimal
+  - name: MARKET_NAME
+    data_type: string
+  - name: STATE
+    data_type: string
+  - name: REGION
+    data_type: string

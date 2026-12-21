@@ -1,0 +1,6 @@
+unique_name: Fee Revenue YoY Growth
+object_type: metric_calc
+label: Fee Revenue YoY Growth
+description: "Year-over-year growth of commercial payments fee revenue."
+expression: "IIF(IsEmpty([Measures].[Fee Revenue Prior Year]) OR [Measures].[Fee Revenue Prior Year] = 0, NULL, ([Measures].[Fee Revenue] - [Measures].[Fee Revenue Prior Year]) / [Measures].[Fee Revenue Prior Year])"
+format: "0.00%"

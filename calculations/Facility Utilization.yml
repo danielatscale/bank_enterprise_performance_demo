@@ -1,0 +1,6 @@
+unique_name: Facility Utilization
+object_type: metric_calc
+label: Facility Utilization
+description: "Outstanding balance divided by commitments."
+expression: "IIF(IsEmpty([Measures].[Commitment Amount]) OR [Measures].[Commitment Amount] = 0, NULL, [Measures].[Outstanding Balance] / [Measures].[Commitment Amount])"
+format: "0.00%"

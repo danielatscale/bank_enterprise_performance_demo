@@ -1,0 +1,6 @@
+unique_name: bank_enterprise_performance_catalog
+object_type: catalog
+label: bank_enterprise_performance
+version: '1.10'
+aggressive_agg_promotion: false
+build_speculative_aggs: false

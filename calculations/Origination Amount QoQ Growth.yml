@@ -1,0 +1,6 @@
+unique_name: Origination Amount QoQ Growth
+object_type: metric_calc
+label: Origination Amount QoQ Growth
+description: "Quarter-over-quarter growth of originated principal."
+expression: "IIF(IsEmpty([Measures].[Origination Amount Prior Quarter]) OR [Measures].[Origination Amount Prior Quarter] = 0, NULL, ([Measures].[Origination Amount] - [Measures].[Origination Amount Prior Quarter]) / [Measures].[Origination Amount Prior Quarter])"
+format: "0.00%"

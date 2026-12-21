@@ -1,0 +1,16 @@
+tables:
+- name: DIM_MARKET
+  schema: BANK_ENTERPRISE_PERFORMANCE
+  row_count: 30
+  declared_primary_key: [MARKET_ID]
+  columns:
+  - name: MARKET_ID
+    type: NUMBER
+    distinct_count: 30
+  - name: MARKET_NAME
+    type: TEXT
+  - name: STATE
+    type: TEXT
+    distinct_count: 15
+  - name: REGION
+    type: TEXT

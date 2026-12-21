@@ -1,0 +1,12 @@
+unique_name: Deposit Account Count
+object_type: metric
+label: Deposit Account Count
+description: "Number of open deposit accounts. Semi-additive: the last snapshot in the period."
+calculation_method: sum
+dataset: FACT_DEPOSIT_SNAPSHOT
+column: ACCOUNT_COUNT
+unrelated_dimensions_handling: repeat
+semi_additive:
+  position: last
+  relationships:
+    - deposit_date

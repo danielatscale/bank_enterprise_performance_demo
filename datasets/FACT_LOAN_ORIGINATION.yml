@@ -1,0 +1,54 @@
+unique_name: FACT_LOAN_ORIGINATION
+object_type: dataset
+label: FACT_LOAN_ORIGINATION
+connection_id: Connection - BANK_ENTERPRISE_PERFORMANCE
+table: FACT_LOAN_ORIGINATION
+columns:
+  - name: LOAN_ID
+    data_type: decimal
+  - name: ORIGINATION_DATE
+    data_type: date
+  - name: CUSTOMER_ID
+    data_type: decimal
+  - name: BRANCH_ID
+    data_type: decimal
+  - name: MARKET_ID
+    data_type: decimal
+  - name: PRODUCT_ID
+    data_type: decimal
+  - name: LOAN_AMOUNT
+    data_type: decimal
+  - name: CURRENT_BALANCE
+    data_type: decimal
+  - name: INTEREST_RATE_PCT
+    data_type: double
+  - name: TERM_MONTHS
+    data_type: decimal
+  - name: FICO_BAND
+    data_type: string
+  - name: LTV
+    data_type: double
+  - name: VINTAGE
+    data_type: string
+  - name: DELINQUENCY_STATUS
+    data_type: string
+  - name: DAYS_PAST_DUE
+    data_type: decimal
+  - name: VINTAGE_YEAR
+    data_type: string
+    sql: "LEFT(VINTAGE, 4)"
+  - name: IS_30_DPD
+    data_type: long
+    sql: "CASE WHEN DELINQUENCY_STATUS = '30 DPD' THEN 1 ELSE 0 END"
+  - name: IS_60_DPD
+    data_type: long
+    sql: "CASE WHEN DELINQUENCY_STATUS = '60 DPD' THEN 1 ELSE 0 END"
+  - name: IS_90_PLUS_DPD
+    data_type: long
+    sql: "CASE WHEN DELINQUENCY_STATUS = '90+ DPD' THEN 1 ELSE 0 END"
+  - name: IS_DELINQUENT
+    data_type: long
+    sql: "CASE WHEN DELINQUENCY_STATUS <> 'Current' THEN 1 ELSE 0 END"
+  - name: DELINQUENT_BALANCE
+    data_type: decimal
+    sql: "CASE WHEN DELINQUENCY_STATUS <> 'Current' THEN CURRENT_BALANCE ELSE 0 END"

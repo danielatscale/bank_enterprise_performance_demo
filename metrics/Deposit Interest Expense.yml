@@ -1,0 +1,8 @@
+unique_name: Deposit Interest Expense
+object_type: metric
+label: Deposit Interest Expense
+description: "Interest expense paid on deposits in the period (USD)."
+calculation_method: sum
+dataset: FACT_DEPOSIT_SNAPSHOT
+column: INTEREST_EXPENSE_MTD
+unrelated_dimensions_handling: repeat

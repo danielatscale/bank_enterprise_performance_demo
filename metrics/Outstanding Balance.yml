@@ -1,0 +1,12 @@
+unique_name: Outstanding Balance
+object_type: metric
+label: Outstanding Balance
+description: "CRE and middle-market facility outstandings (USD). Semi-additive: the last snapshot in the period."
+calculation_method: sum
+dataset: FACT_LOAN_FACILITY_SNAPSHOT
+column: OUTSTANDING_BALANCE
+unrelated_dimensions_handling: repeat
+semi_additive:
+  position: last
+  relationships:
+    - facility_date

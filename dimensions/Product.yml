@@ -1,0 +1,29 @@
+unique_name: Product
+object_type: dimension
+label: Product
+description: Bank product across all lines of business (Line of Business > Product Category > Product), e.g. Mortgage, Home Equity (HELOC), Auto (Indirect Auto Loan), deposit and treasury/payment products.
+type: standard
+hierarchies:
+  - unique_name: Product Hierarchy
+    label: Product Hierarchy
+    levels:
+      - unique_name: Product Line of Business
+      - unique_name: Product Category
+      - unique_name: Product Name
+level_attributes:
+  - unique_name: Product Line of Business
+    label: Product Line of Business
+    dataset: DIM_PRODUCT
+    key_columns: [LINE_OF_BUSINESS]
+    name_column: LINE_OF_BUSINESS
+  - unique_name: Product Category
+    label: Product Category
+    dataset: DIM_PRODUCT
+    key_columns: [LINE_OF_BUSINESS, PRODUCT_CATEGORY]
+    name_column: PRODUCT_CATEGORY
+  - unique_name: Product Name
+    label: Product
+    dataset: DIM_PRODUCT
+    key_columns: [PRODUCT_ID]
+    name_column: PRODUCT_NAME
+    is_unique_key: true

@@ -1,0 +1,8 @@
+unique_name: Loan Current Balance
+object_type: metric
+label: Loan Current Balance
+description: "Current outstanding balance of originated consumer loans, as of the latest month (USD)."
+calculation_method: sum
+dataset: FACT_LOAN_ORIGINATION
+column: CURRENT_BALANCE
+unrelated_dimensions_handling: repeat

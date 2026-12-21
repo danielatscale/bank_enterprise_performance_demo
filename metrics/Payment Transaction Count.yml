@@ -1,0 +1,8 @@
+unique_name: Payment Transaction Count
+object_type: metric
+label: Payment Transaction Count
+description: "Number of commercial payment transactions."
+calculation_method: sum
+dataset: FACT_PAYMENT_TRANSACTION
+column: TRANSACTION_COUNT
+unrelated_dimensions_handling: repeat
